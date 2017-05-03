@@ -1,1 +1,1 @@
-Projekt von Paulo Pinto, Dennis Jakob und Dominik da Silva Cordeiro
+Projekt von Paulo Pinto, Dennis Jakob und Dominic da Silva Cordeiro
