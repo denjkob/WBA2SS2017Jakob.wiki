@@ -1,4 +1,5 @@
 # Informationsszenario
+Beispiele: https://www.medieninformatik.th-koeln.de/w/BeispielszenarienSoSe17
 
 # Was leisten Dienstgeber/Dienstnehmer?
 SRP Analyse für  _______________ 
