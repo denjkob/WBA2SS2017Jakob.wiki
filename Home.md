@@ -1,1 +1,1 @@
-Welcome to the WBA2SS2017PintoJakobDaSilvaCordeiro wiki!
+Projekt von Paulo Pinto, Dennis Jakob und Dominik da Silva Cordeiro
