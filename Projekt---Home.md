@@ -3,12 +3,12 @@ Sam möchte gerne einen Film drehen mit einer möglichst profisionellen Ausrüst
 
 
 # Was leisten Dienstgeber/Dienstnehmer?
-SRP Analyse für  _______________ 
+SRP Analyse für ein verteiltes System zum Vergleichen und Sichten von Angeboten im Bereich Film und Kamera   
 
 * Der Dienstgeber stellt eine Übersicht über die Angebote verschiedener Seiten zur Vefügung.
 * Der Dienstgeber stellt Preisvergleiche zur Verfügung.
 * Der Dienstgeber stellt eine Filter Funktion zu Verfügung.
-* Der Dienstgeben stellt Verlinkungen zu den Shops zu Verfügung.
+* Der Dienstgeber stellt Verlinkungen zu den Shops zu Verfügung.
 * Der Dienstnutzer macht die Filterauswahl selbst.
 * Der Dienstnutzer macht den Einkauf bei den verschiedenen Shops selbst.
 
