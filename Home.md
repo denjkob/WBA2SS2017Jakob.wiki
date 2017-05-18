@@ -1,14 +1,13 @@
 # Informationsszenario
-Sam möchte gerne einen Film drehen mit einer möglichst profisionellen Ausrüstung. Es sucht im Internet nach Händlern und Shops die Sachen wie Kameras, Lichter, Greenscreens und vieles andere zum filmen verkaufen oder vermieten. Er wird bei vielen Händlern fündig, kann aber nicht abschätzen ob die Kameras  wirklich zum besten Preis angeboten werden oder ob er dieselben Kameras bei anderen Händlern günstiger bekommt. Zudem findet er nicht immer alles was er braucht bei demselben Händler.
+Sam ist ein Hobby Filmproduzent. Er dreht mit einer recht professionellen Ausrüstung. Über die Zeit haben sich einige Sachen wie Kameras, Lichter, Greenscreens und vieles anderes zum filmen angesammelt. Deshalb kommt er auf die Idee, Ausrüstung die er für seine Drehs gerade nicht braucht zu vermieten. Dadurch hilft er anderen relativ günstig an Ausrüstung zu kommen und verdient selber ein wenig Geld für den Dreh seiner Filme. Um die Vermietung von seiner Ausrüstung zu bewerkstelligen braucht er allerdings einen Weg um zu erfassen welche Ausrüstung er verleihen kann, welche er gerade verliehen hat und wie viel die Kosten der Vermietung betragen auf Basis eines Tages Preises und einer festgelegten Ausleihzeit. 
 
 
 # Was leisten Dienstgeber/Dienstnehmer?
 SRP Analyse für ein verteiltes System zum Vergleichen und Sichten von Angeboten im Bereich Film und Kamera   
 
-* Der Dienstgeber stellt eine Übersicht über die Angebote verschiedener Seiten zur Vefügung.
+* Der Dienstgeber stellt eine Übersicht über die angebotene Ausrüstung zur Vefügung.
 * Der Dienstgeber stellt Preisvergleiche zur Verfügung.
 * Der Dienstgeber stellt eine Filter Funktion zu Verfügung.
-* Der Dienstgeber stellt Verlinkungen zu den Shops zu Verfügung.
+* Der Dienstgeber stellt die Auswahl der Leihzeit zu Verfügung.
 * Der Dienstnutzer macht die Filterauswahl selbst.
-* Der Dienstnutzer macht den Einkauf bei den verschiedenen Shops selbst.
 
