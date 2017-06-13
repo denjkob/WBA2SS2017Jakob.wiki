@@ -11,11 +11,4 @@ SRP Analyse für ein verteiltes System zum Vergleichen und Sichten von Angeboten
 * Der Dienstgeber stellt die Auswahl der Leihzeit zu Verfügung.
 * Der Dienstnutzer macht die Filterauswahl selbst.
 
-# Link zur API Analyse
-https://docs.google.com/document/d/1y8gCz6Z-qyv3QSQx80vBbBrHQXm8nJ4X7WJPdpK-UfY/edit?usp=sharing
-
-# Link zur REST Modellierung
-
-https://docs.google.com/document/d/1whRfrL-G-qYh7Gfede8g1JTcSuDh58GBfvO2BLP6wHQ/edit?usp=sharing
-
 
