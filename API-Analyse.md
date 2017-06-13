@@ -1,1 +1,1 @@
-TODO
+https://docs.google.com/document/d/1y8gCz6Z-qyv3QSQx80vBbBrHQXm8nJ4X7WJPdpK-UfY/edit?usp=sharing
