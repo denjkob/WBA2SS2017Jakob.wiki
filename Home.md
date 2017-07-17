@@ -1,13 +1,11 @@
 # Informationsszenario
-Sam ist ein Hobby Filmproduzent. Er dreht mit einer recht professionellen Ausrüstung. Über die Zeit haben sich einige Sachen wie Kameras, Lichter, Greenscreens und vieles anderes zum filmen angesammelt. Deshalb kommt er auf die Idee, Ausrüstung die er für seine Drehs gerade nicht braucht zu vermieten. Dadurch hilft er anderen relativ günstig an Ausrüstung zu kommen und verdient selber ein wenig Geld für den Dreh seiner Filme. Um die Vermietung von seiner Ausrüstung zu bewerkstelligen braucht er allerdings einen Weg um zu erfassen welche Ausrüstung er verleihen kann, welche er gerade verliehen hat und wie viel die Kosten der Vermietung betragen auf Basis eines Tages Preises und einer festgelegten Ausleihzeit. 
+Sam hat eine große Sammlung an Videospielen. Viele seiner Freunde haben seine Sammlung schon gesehen und wollten schon öfter das ein oder andere Spiel ausleihen. Bisher hatte er dies immer abgelehnt, da er damit rechnet, bei seiner großen Sammlung schnell den Überblick zu verlieren. Außerdem konnte er sich schon immer schwer merken, welcher seiner Freunde er was ausgeliehen hatte. Deswegen würde er gerne ein System haben, in dem er seine Freunde und seine Spiele eintragen kann sowie wer welche Spiele ausgeliehen hat.So hätte er immer einen guten Überblick über den Stand seiner Sammlung.
 
 
 # Was leisten Dienstgeber/Dienstnehmer?
 SRP Analyse für ein verteiltes System zum Vergleichen und Sichten von Angeboten im Bereich Film und Kamera   
 
-* Der Dienstgeber stellt eine Übersicht über die angebotene Ausrüstung zur Vefügung.
-* Der Dienstgeber stellt Preisvergleiche zur Verfügung.
-* Der Dienstgeber stellt eine Filter Funktion zu Verfügung.
+* Der Dienstgeber stellt eine Übersicht über die angebotenen Videospiele zur Vefügung.
 * Der Dienstgeber stellt die Auswahl der Leihzeit zu Verfügung.
 * Der Dienstnutzer macht die Filterauswahl selbst.
 
