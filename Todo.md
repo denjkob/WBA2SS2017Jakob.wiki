@@ -1,0 +1,4 @@
+- id wird automatisch eingetragen - done
+- faye funkioniert
+- bessere API Einbindung(?)
+- Login Funktion
