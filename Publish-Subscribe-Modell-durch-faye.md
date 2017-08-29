@@ -9,3 +9,5 @@ Auf diesem Kanal werden Nachrichten zu Änderungen der Ressourcen ausgegeben. Be
 Auf diesem Kanal werden Nachrichten zur Löschung von Ressourcen ausgegeben. Beispiel: Ein Videospiel wurde gelöscht und ist nicht mehr zum Ausleihen verfügbar.
 ### /messages/orders
 Auf diesem Kanal werden Informationen ausgegeben wenn ein Videospiel ausgeliehen wurde oder wieder freigegeben ist.
+
+Um alle Kanäle zu abonnieren können auch /messages/* und /messages/** genutzt werden.
