@@ -1,5 +1,0 @@
-- id wird automatisch eingetragen - done
-- faye funkioniert
-- bessere API Einbindung(?)
-- Validator um gespeicherte Daten konsistent zu machen - done
-- Login Funktion / Registrierungsfunktion
