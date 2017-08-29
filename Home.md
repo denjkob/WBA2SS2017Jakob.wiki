@@ -3,10 +3,13 @@ Sam hat eine große Sammlung an Videospielen. Viele seiner Freunde haben seine S
 
 
 # Was leisten Dienstgeber/Dienstnehmer?
-SRP Analyse für ein verteiltes System zum Vergleichen und Sichten von Angeboten im Bereich Film und Kamera   
+SRP Analyse für ein verteiltes System zum Ausleihen von Videospielen   
 
-* Der Dienstgeber stellt eine Übersicht über die angebotenen Videospiele zur Vefügung.
+* Der Dienstgeber stellt eine Übersicht über die angebotenen Videospiele zur Verfügung.
+* Der Dienstgeber stellt eine Übersicht aller Nutzer zur Verfügung.
+* Der Dienstgeber stellt die Möglichkeit zum Ausleihen zur Verfügung
 * Der Dienstgeber stellt die Auswahl der Leihzeit zu Verfügung.
-* Der Dienstnutzer macht die Filterauswahl selbst.
+* Der Dienstnutzer macht die API Anbindung selbst.
+* Der Dienstnutzer macht ein Publish/Subscribe System selbst.
 
 
