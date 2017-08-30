@@ -4,7 +4,7 @@ In unseren Projekt haben wir ein kleines Verleih System umgesetzt in welchem man
 Mit einem REST Client können wie in der REST API Dokumentation beschrieben Benutzer und Spiele hinzugefügt,verändert, gelöscht und geordert werden. Alle Funktionen sind erreichbar und funktioneren problemlos.
 Mehr Infos bei der REST API.
 
-##Dienstgeber
+## Dienstgeber
 Der Dienstgeber stellt im Backend viele der Funktionen bereit die in der REST Modellierung genannt werden. Er ist zuständig für die Konsistenz der Daten und stellt sicher, das falsche Daten nicht abgespeichert werden. Dies ist realisiert durch einen Validator der die gesendeten Daten validiert.
 
 ## Dienstnutzer
